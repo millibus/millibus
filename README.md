@@ -2,7 +2,15 @@
 
 Hi — I'm a developer focused on practical tooling, dashboards, and indie game projects.
 
+I publish my games and software as **[One Harbor Studios](https://oneharborstudios.com)**.
+
 ## Spotlight
+
+### One Harbor Studios
+My studio site for browser games and practical software.
+- Play Pharos and Blacktide (two takes on Keeper vs Raider), Salt Vigil and Monkey Run, plus playtests of upcoming games.
+- Software includes MeetingScribe, a local Windows meeting transcriber.
+- Site: https://oneharborstudios.com
 
 ### screen-snip-manager (SHOWCASE)
 Native macOS menu-bar clipboard manager built with Swift & SwiftUI.
@@ -29,6 +37,7 @@ I build developer tools, dashboards, and games — a mix of native macOS apps, T
 Tech stack: Swift, SwiftUI, TypeScript, React/Next.js, Python, Godot (GDScript), Node.js
 
 ## How to find things
+- Studio: https://oneharborstudios.com
 - Code: https://github.com/millibus
 - Open-source demos and dashboards: check the repos above for live demos or GitHub Pages links where available.
 
